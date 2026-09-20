@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "id": "goal",
+      "prompt": "What are you trying to create?",
+      "required": true
+    },
+    {
+      "id": "problem",
+      "prompt": "What problem should it solve?",
+      "required": true
+    },
+    {
+      "id": "user",
+      "prompt": "Who is the primary user or beneficiary?",
+      "required": true
+    },
+    {
+      "id": "first_useful_result",
+      "prompt": "What is the smallest first result that would already be useful or demonstrate the core idea?",
+      "required": true
+    },
+    {
+      "id": "constraints",
+      "prompt": "What important constraints already exist? (budget, platform, privacy, offline use, regulations, time, etc.)",
+      "required": false
+    },
+    {
+      "id": "existing_assets",
+      "prompt": "What existing code, data, documents, prototypes, repositories, APIs, devices, or services should be reused?",
+      "required": false
+    },
+    {
+      "id": "success",
+      "prompt": "What observable evidence would show that the first meaningful version works?",
+      "required": true
+    },
+    {
+      "id": "unknowns",
+      "prompt": "What are the biggest unknowns or assumptions that could materially change the project?",
+      "required": false
+    }
+  ]
+}

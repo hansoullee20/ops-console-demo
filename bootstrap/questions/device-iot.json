@@ -1,0 +1,10 @@
+{
+  "profile": "device-iot",
+  "questions": [
+    "Which physical device, sensors, actuators, or interfaces are involved?",
+    "What physical failure modes matter?",
+    "What must work without network or cloud access?",
+    "What bench or hardware-in-the-loop evidence is required?",
+    "Could a failure create a safety or security impact?"
+  ]
+}

@@ -1,0 +1,5 @@
+capability: authentication
+activates:
+- authentication_tests
+- credential_handling
+- session_security

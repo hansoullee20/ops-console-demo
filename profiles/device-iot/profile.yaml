@@ -1,0 +1,13 @@
+profile: device-iot
+default_functions:
+  - physical_requirements
+  - hardware
+  - firmware
+  - integration
+  - validation
+testing_defaults:
+  - unit_if_logic
+  - interface
+  - bench
+  - hardware_in_loop
+  - failure_recovery

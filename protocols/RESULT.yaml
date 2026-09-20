@@ -1,0 +1,26 @@
+type: RESULT
+task: T-000
+from: ROOM
+authority_owner: ROOM
+executor: null
+status: COMPLETE
+
+execution_evidence:
+  environment: null
+  repository: null
+  worktree: null
+  branch: null
+  base_sha: null
+  result_sha: null
+  commands: []
+  tests: []
+
+artifacts: []
+evidence: []
+changed_files: []
+issues: []
+
+evidence_returned_to: ROOM
+verification_owner: ROOM
+verification_status: PENDING
+recommended_next_action: null

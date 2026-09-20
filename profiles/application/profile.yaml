@@ -1,0 +1,14 @@
+profile: application
+default_functions:
+  - product_ux
+  - security
+  - integration_validation
+optional_functions:
+  - frontend
+  - backend_api
+  - data_persistence
+testing_defaults:
+  - unit_if_logic
+  - integration_if_modules
+  - e2e_if_user_flow
+  - security_by_risk

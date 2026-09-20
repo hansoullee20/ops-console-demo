@@ -1,0 +1,47 @@
+type: CONTROL_TO_CONTROL
+id: C2C-000
+message_type: FRAMEWORK_FEEDBACK
+subject: ""
+
+source:
+  project: PROJECT_A
+  control: 00_CONTROL
+
+target:
+  project: PROJECT_B
+  control: 00_CONTROL
+
+authority_boundary:
+  source_owns: []
+  target_owns: []
+  cross_project_mutation_authorized: false
+
+request:
+  requested_actions: []
+  evidence_refs: []
+  compatibility_constraints: []
+
+safety_rules:
+  - communication_does_not_equal_synchronization
+  - source_state_does_not_change_without_source_control_acceptance
+  - target_state_does_not_change_without_target_control_acceptance
+  - do_not_nest_project_or_template_repositories_for_communication
+  - use_reports_releases_patches_or_migration_proposals_for_adoption
+
+response_contract:
+  type: CONTROL_TO_CONTROL_RESPONSE
+  fields:
+    - source_project
+    - target_project
+    - message_type
+    - subject
+    - assessment
+    - decision
+    - rationale
+    - target_actions
+    - source_actions_required
+    - compatibility_impact
+    - migration_required
+    - target_repository_changed
+    - target_final_sha
+    - follow_up_required

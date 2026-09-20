@@ -1,0 +1,8 @@
+type: ESCALATION
+task: T-000
+from: ROOM
+to: CONTROL
+reason: ""
+evidence: []
+options: []
+decision_required: ""

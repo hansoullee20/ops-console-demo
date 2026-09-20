@@ -1,0 +1,23 @@
+type: object
+required: [id, objective]
+properties:
+  id: {type: string}
+  status: {type: string}
+  owner: {type: string}
+  authority_owner: {type: string}
+  objective: {type: string}
+  dependencies: {type: array}
+  acceptance: {type: array}
+  evidence: {type: array}
+  execution:
+    type: object
+    properties:
+      mode: {type: string}
+      executor: {}
+      authorized_environment: {}
+      repository: {}
+      worktree: {}
+      branch: {}
+      base_sha: {}
+  evidence_return_to: {}
+  verification_owner: {}

@@ -1,0 +1,8 @@
+type: object
+required: [id, kind, location]
+properties:
+  id: {type: string}
+  kind: {type: string}
+  location: {type: string}
+  supports: {type: array}
+  provenance: {type: string}

@@ -1,0 +1,13 @@
+profile: automation-service
+default_functions:
+  - workflow_requirements
+  - integrations
+  - core_logic
+  - automation_infrastructure
+  - validation_operations
+testing_defaults:
+  - unit
+  - contract
+  - integration
+  - retry_failure
+  - idempotency

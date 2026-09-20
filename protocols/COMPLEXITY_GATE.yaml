@@ -1,0 +1,19 @@
+type: COMPLEXITY_GATE
+id: CG-000
+review:
+  project_structure: []
+  room_structure: []
+  architecture: []
+  logic: []
+  code: []
+  dependencies: []
+  process: []
+  documentation: []
+  context_loading: []
+  token_usage: []
+proposals:
+  remove: []
+  merge: []
+  simplify: []
+  defer: []
+measurement_plan: []

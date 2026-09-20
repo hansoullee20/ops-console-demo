@@ -1,0 +1,11 @@
+profile: knowledge-publication
+default_functions:
+  - scope_curriculum
+  - sources_authorities
+  - analysis_drafting
+  - verification
+  - delivery
+testing_defaults:
+  - claim_verification
+  - citation_integrity
+  - render_validation

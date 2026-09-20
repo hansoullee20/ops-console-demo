@@ -1,0 +1,6 @@
+capability: backend-api
+activates:
+- unit_tests
+- contract_tests
+- integration_tests
+- api_security_review

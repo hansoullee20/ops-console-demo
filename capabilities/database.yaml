@@ -1,0 +1,5 @@
+capability: database
+activates:
+- schema_tests
+- migration_tests
+- data_integrity_checks

@@ -1,0 +1,5 @@
+capability: evidence-verification
+activates:
+- claim_traceability
+- citation_integrity
+- independent_review

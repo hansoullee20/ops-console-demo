@@ -1,0 +1,19 @@
+rules:
+  - name: rooms_are_not_folders
+    statement: source folders do not automatically create rooms
+  - name: security_function_application
+    when: primary_or_secondary_profile_contains_application
+    activate: security_function
+  - name: dedicated_security_room
+    when_any:
+      - public_network_exposure
+      - personal_or_sensitive_data
+      - authentication
+      - multiple_privilege_roles
+      - privileged_actions
+      - elevated_security_level
+    activate: dedicated_security_room
+  - name: testing_by_failure_surface
+    statement: choose validation by what can fail
+  - name: minimal_generation
+    statement: do not generate unused infrastructure

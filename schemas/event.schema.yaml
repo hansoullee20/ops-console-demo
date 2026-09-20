@@ -1,0 +1,9 @@
+type: object
+required: [id, timestamp, type]
+properties:
+  id: {type: string}
+  timestamp: {type: string}
+  type: {type: string}
+  actor: {type: string}
+  refs: {type: array}
+  summary: {type: string}

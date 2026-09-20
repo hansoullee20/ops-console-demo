@@ -1,0 +1,6 @@
+capability: machine-learning
+activates:
+- baseline
+- train_validation_test_separation
+- leakage_checks
+- metric_regression

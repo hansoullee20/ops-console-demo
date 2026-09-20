@@ -1,0 +1,10 @@
+{
+  "profile": "automation-service",
+  "questions": [
+    "Which systems or APIs must be integrated?",
+    "Which actions must be idempotent?",
+    "How should retries and partial failures behave?",
+    "Which credentials or service permissions are required?",
+    "What scheduled or unattended operation must be monitored?"
+  ]
+}

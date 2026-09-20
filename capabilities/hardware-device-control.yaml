@@ -1,0 +1,6 @@
+capability: hardware-device-control
+activates:
+- interface_tests
+- bench_tests
+- hardware_in_loop
+- device_security

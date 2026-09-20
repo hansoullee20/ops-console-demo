@@ -1,0 +1,10 @@
+type: TEAM_SYNC
+room: ROOM
+status: IN_PROGRESS
+completed_since_last_sync: []
+current_work: []
+blockers: []
+dependencies: []
+next_actions: []
+project_observations: []
+improvement_proposals: []

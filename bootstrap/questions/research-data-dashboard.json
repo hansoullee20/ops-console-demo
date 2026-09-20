@@ -1,0 +1,10 @@
+{
+  "profile": "research-data-dashboard",
+  "questions": [
+    "What is the research question or decision the analysis should support?",
+    "What data exists and what are its known limitations?",
+    "What baseline should the method or model be compared against?",
+    "What would falsify the central assumption?",
+    "What outputs must be reproducible?"
+  ]
+}

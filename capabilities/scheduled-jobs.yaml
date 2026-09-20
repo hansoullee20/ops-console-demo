@@ -1,0 +1,5 @@
+capability: scheduled-jobs
+activates:
+- idempotency
+- retry_failure_tests
+- service_credentials_review

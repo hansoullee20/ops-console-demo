@@ -1,0 +1,28 @@
+type: TASK
+id: T-000
+from: CONTROL
+to: ROOM
+authority_owner: ROOM
+objective: ""
+inputs: []
+dependencies: []
+acceptance: []
+context_refs: []
+
+execution:
+  mode: OWNER_EXECUTES
+  executor: null
+  authorized_environment: null
+  repository: null
+  worktree: null
+  branch: null
+  base_sha: null
+
+evidence_return_to: ROOM
+verification_owner: ROOM
+
+return_required:
+  - result
+  - evidence
+  - changed_files
+  - blockers

@@ -1,0 +1,23 @@
+framework:
+  name: project-operating-template
+  version: 0.3.3-alpha.1
+
+project:
+  name: null
+  status: UNINITIALIZED
+  primary_profile: null
+  secondary_profiles: []
+  capabilities: []
+  version_status: CONCEPT
+
+next_action: DEFINE_PROJECT
+
+authority:
+  template_bootstrap_state: project.yaml
+  instantiated_project_state: .project/project.json
+  framework_spec: framework/PROJECT_OPERATING_FRAMEWORK.md
+
+measurement:
+  token_metrics:
+    availability: UNKNOWN
+    provenance_required: true

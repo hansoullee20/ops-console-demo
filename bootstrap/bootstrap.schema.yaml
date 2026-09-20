@@ -1,0 +1,11 @@
+type: object
+required: [framework, project, next_action]
+properties:
+  framework:
+    type: object
+    required: [name, version]
+  project:
+    type: object
+    required: [status, version_status]
+  next_action:
+    type: string

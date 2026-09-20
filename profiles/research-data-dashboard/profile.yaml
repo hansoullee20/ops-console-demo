@@ -1,0 +1,12 @@
+profile: research-data-dashboard
+default_functions:
+  - research_scope
+  - data
+  - methods_model
+  - analysis_visualization
+  - validation_reproducibility
+testing_defaults:
+  - data_quality
+  - unit_transformations
+  - baseline_comparison
+  - reproducibility

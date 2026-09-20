@@ -1,0 +1,4 @@
+capability: dashboard
+activates:
+- data_to_display_consistency
+- render_smoke_tests

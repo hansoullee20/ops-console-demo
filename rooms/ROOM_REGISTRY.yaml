@@ -1,0 +1,8 @@
+rooms:
+  - id: "00"
+    name: Control
+    required: true
+  - id: DASHBOARD
+    name: Dashboard
+    required_function: true
+specialist_rooms: []

@@ -1,0 +1,27 @@
+version_status:
+  - CONCEPT
+  - PRE_PILOT
+  - PILOT
+  - ALPHA
+  - BETA
+  - RELEASE_CANDIDATE
+  - PRODUCTION
+  - MAINTENANCE
+
+security_levels:
+  - BASIC
+  - STANDARD
+  - ELEVATED
+  - HIGH
+
+dedicated_room_if_any:
+  - public_network_exposure
+  - personal_or_sensitive_data
+  - authentication
+  - multiple_privilege_roles
+  - privileged_system_actions
+  - externally_accessible_api
+  - payments
+  - material_regulatory_requirements
+  - device_control
+  - elevated_security_level

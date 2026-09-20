@@ -1,0 +1,4 @@
+capability: authorization
+activates:
+- role_boundary_tests
+- privilege_escalation_tests

@@ -1,0 +1,5 @@
+capability: file-upload
+activates:
+- file_type_validation
+- size_controls
+- path_handling_review

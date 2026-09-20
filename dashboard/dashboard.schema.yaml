@@ -1,0 +1,21 @@
+project:
+  status: null
+  milestone: null
+  blockers: []
+rooms: []
+tasks: []
+validation:
+  status: UNKNOWN
+repository_health:
+  status: UNKNOWN
+security:
+  status: NOT_APPLICABLE
+token_efficiency:
+  provenance: UNKNOWN
+  total_tokens: null
+  tokens_per_completed_task: null
+  control_load_ratio: null
+  coordination_ratio: null
+  repeated_context_ratio: null
+  alerts: []
+upcoming_gates: []

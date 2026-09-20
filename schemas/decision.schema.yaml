@@ -1,0 +1,8 @@
+type: object
+required: [id, status, decision]
+properties:
+  id: {type: string}
+  status: {type: string}
+  decision: {type: string}
+  evidence: {type: array}
+  supersedes: {}

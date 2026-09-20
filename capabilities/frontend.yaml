@@ -1,0 +1,5 @@
+capability: frontend
+activates:
+- component_tests
+- build_validation
+- e2e_if_critical_flow

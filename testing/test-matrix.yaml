@@ -1,0 +1,13 @@
+failure_surfaces:
+  pure_logic: [unit]
+  modules: [integration]
+  api: [contract, api_integration]
+  ui: [component, end_to_end]
+  database: [schema, migration, integrity]
+  data_pipeline: [data_quality, regression]
+  machine_learning: [baseline, leakage, evaluation, model_regression]
+  device_iot: [interface, bench, hardware_in_loop, recovery]
+  knowledge_product: [claim_verification, citation_integrity, render_validation]
+  dashboard: [data_to_display_consistency]
+  scheduled_automation: [retry, idempotency, failure]
+  documents_slides: [build, render, link]

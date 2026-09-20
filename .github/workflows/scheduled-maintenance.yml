@@ -1,0 +1,19 @@
+name: Scheduled maintenance review
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "43 4 1 * *"
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          echo "This workflow intentionally performs review-only maintenance."
+          python scripts/validate_repo.py
+          python scripts/health_report.py

@@ -1,0 +1,9 @@
+type: object
+required: [id, name, purpose]
+properties:
+  id: {type: string}
+  name: {type: string}
+  purpose: {type: string}
+  owns: {type: array}
+  dependencies: {type: array}
+  context_budget: {}

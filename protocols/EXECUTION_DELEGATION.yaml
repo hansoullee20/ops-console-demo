@@ -1,0 +1,35 @@
+type: EXECUTION_DELEGATION
+id: XD-000
+task: T-000
+
+authority_owner: ROOM
+executor: EXECUTION_AGENT
+
+authorized_environment:
+  environment_id: null
+  host: null
+  repository: null
+  worktree: null
+  branch: null
+  base_sha: null
+
+scope:
+  objective: ""
+  allowed_actions: []
+  prohibited_actions: []
+
+evidence_return_to: ROOM
+verification_owner: ROOM
+
+evidence_required:
+  - implementation_summary
+  - changed_files
+  - commands_run
+  - tests_and_results
+  - result_sha_if_applicable
+  - deviations_or_blockers
+
+notes:
+  - execution_delegation_does_not_transfer_ownership
+  - executor_must_not_expand_scope_without_approval
+  - credentials_must_not_be_embedded

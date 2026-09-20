@@ -1,0 +1,10 @@
+{
+  "profile": "application",
+  "questions": [
+    "What platforms must the application support?",
+    "Will it require authentication or multiple privilege levels?",
+    "Will it expose an API or be reachable from the public internet?",
+    "Will it process personal or sensitive data?",
+    "Which user flows require end-to-end validation?"
+  ]
+}
